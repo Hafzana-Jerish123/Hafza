@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Expense Analytics Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Daily Expense Analytics Dashboard</h1>
+
+    <div class="balance-card">
+        <h2>Total Balance</h2>
+        <h3>₹ <span id="balance">0</span></h3>
+    </div>
+
+    <div class="form">
+        <input type="text" id="description" placeholder="Enter Description">
+
+        <input type="number" id="amount" placeholder="Enter Amount">
+
+        <select id="type">
+            <option value="income">Income</option>
+            <option value="expense">Expense</option>
+        </select>
+
+        <button id="addBtn">Add Transaction</button>
+    </div>
+
+    <div class="summary">
+        <div class="box">
+            <h3>Income</h3>
+            <p>₹ <span id="income">0</span></p>
+        </div>
+
+        <div class="box">
+            <h3>Expense</h3>
+            <p>₹ <span id="expense">0</span></p>
+        </div>
+    </div>
+
+    <h2>Transaction History</h2>
+    <ul id="history"></ul>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
